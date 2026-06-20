@@ -26,43 +26,27 @@ Este proyecto realiza un análisis exhaustivo de la comunidad de One Piece en re
 
 ## 📁 Estructura del Proyecto
 
+```
 04_Character_Power/
-
 │
-
 ├── 📓 character_power_analysis.ipynb  # Notebook principal con análisis completo
-
 ├── 🐍 character_power.py              # Script principal ejecutable
-
 ├── 🔧 utils.py                        # Funciones utilitarias
-
 ├── 📋 requirements.txt                # Dependencias del proyecto
-
 ├── 📖 README.md                       # Documentación
-
 ├── 🚫 .gitignore                      # Archivos a ignorar
-
 │
-
 ├── 📂 config/
-
 │   └── characters.json                # Configuración de personajes y arcos
-
 │
-
 ├── 📂 data/
-
 │   ├── raw/                          # Datos crudos del scraping
-
 │   └── processed/                    # Datos procesados
-
 │
-
 └── 📂 output/
-
-│   ├── figures/                      # Visualizaciones generadas
-    
-│   └── reports/                      # Reportes exportados
+    ├── figures/                      # Visualizaciones generadas
+    └── reports/                      # Reportes exportados
+```
 
 ## 🚀 Instalación
 
@@ -184,8 +168,7 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 
 ## 👤 Autor
 
-César Adrián Delgado Díaz
-
+- 👤 Autor : **César Adrián Delgado Díaz**
 - 💼 LinkedIn: [linkedin.com/in/cesar-delgado-diaz](linkedin.com/in/cesar-delgado-diaz)
 - 🐙 GitHub: [github.com/tu-usuario](https://github.com/cesar530)
 
